@@ -145,6 +145,7 @@ test('cleans up pasted text and reports what cannot be typed', async ({ page }) 
   await field.fill('“Ừ”…😀'.normalize('NFD'));
   await expect(page.getByText('sẽ được bỏ ra')).toContainText('😀');
   await page.getByRole('button', { name: 'Gõ văn bản này' }).click();
+  await page.getByTestId('next-key').waitFor();
   await typeKeys(page, '"U72"...');
   await expect(page.getByTestId('result-accuracy')).toHaveText('100%');
 
