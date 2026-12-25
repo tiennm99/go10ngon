@@ -1,0 +1,39 @@
+{
+  "name": "go10ngon",
+  "description": "Luyện gõ 10 ngón tiếng Việt với VNI và Telex trên bàn phím full-size",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tiennm99/go10ngon.git"
+  },
+  "author": "miti99",
+  "license": "Apache-2.0",
+  "homepage": "https://tiennm99.github.io/go10ngon/",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "@playwright/test": "^1.66.1",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "eslint": "^10.17.0",
+    "eslint-plugin-jsdoc": "^65.10.0",
+    "eslint-plugin-svelte": "^3.24.1",
+    "globals": "^17.15.1",
+    "svelte": "^5.63.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

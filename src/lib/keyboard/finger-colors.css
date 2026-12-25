@@ -1,0 +1,61 @@
+/*
+ * One colour per finger, plus the neutral colours of the keyboard and the hands.
+ * Neighbouring fingers differ in lightness as well as hue, so the zones stay apart for
+ * colour-blind learners. --finger-ink is readable on every finger colour.
+ */
+:root {
+  --finger-left-pinky: #f0a3cd;
+  --finger-left-ring: #3585d6;
+  --finger-left-middle: #f0a92b;
+  --finger-left-index: #189a74;
+  --finger-thumb: #98a1ae;
+  --finger-right-index: #6cc3f0;
+  --finger-right-middle: #e4703a;
+  --finger-right-ring: #ead73f;
+  --finger-right-pinky: #9c80e0;
+  --finger-ink: #12151b;
+
+  --key-tint: 34%;
+  --key-face: #ffffff;
+  --key-side: #b9c0cb;
+  --key-text: #171b22;
+  --key-text-soft: #454d5a;
+  --key-outline: #12151b;
+  --key-wrong: #c3202f;
+  --key-wrong-text: #ffffff;
+  --board-case: #dfe3e9;
+  --board-edge: #c5cbd5;
+
+  --hand-skin: #f1e4da;
+  --hand-line: #7d6a5e;
+  --hand-shade: #d9c4b5;
+  --hand-nail-active: #ffffff;
+}
+
+:root[data-theme='dark'] {
+  --finger-left-pinky: #f3aad2;
+  --finger-left-ring: #3f8fe0;
+  --finger-left-middle: #f2b03c;
+  --finger-left-index: #1fa37c;
+  --finger-thumb: #a5aebb;
+  --finger-right-index: #7accf5;
+  --finger-right-middle: #ec7c48;
+  --finger-right-ring: #ecdb52;
+  --finger-right-pinky: #a78dea;
+  --finger-ink: #12151b;
+
+  --key-tint: 30%;
+  --key-face: #232832;
+  --key-side: #0d1015;
+  --key-text: #f3f5f8;
+  --key-text-soft: #ccd2dc;
+  --key-outline: #ffffff;
+  --key-wrong: #d32f3f;
+  --key-wrong-text: #ffffff;
+  --board-case: #171b22;
+  --board-edge: #343b47;
+
+  --hand-skin: #4a4340;
+  --hand-line: #b7a59a;
+  --hand-shade: #655a54;
+}
